@@ -86,3 +86,39 @@ A de-slopped draft can fail the other way: all fragments, no connective tissue.
 > "Good onboarding lowers a new hire's anxiety in the first week, and the ones who feel steady stay longer."
 
 **Changes:** The middle version cut the slop but produced three robotic stubs. The final version keeps one connected sentence with a specific window ("first week") and a real subject ("a new hire").
+
+---
+
+## Example 8: Ghost Citation + Conjunctive Opener
+
+**Before:**
+> "Studies show that remote work boosts productivity. Moreover, experts agree that flexible hours improve retention."
+
+**After:**
+> "Stanford's 2015 Ctrip trial found home workers took 13% more calls and quit half as often. I saw the same on my own team: nobody left the year we dropped fixed hours."
+
+**Changes:** Replaced "studies show" with the named study and its numbers, cut the "Moreover" joiner, and grounded the second claim in the writer's own experience instead of "experts agree." If no real study were available, both sentences would be cut, not dressed up.
+
+---
+
+## Example 9: Rule of Three + Self-Labeling
+
+**Before:**
+> "Our platform is fast, reliable, and scalable. And here's the interesting part: it's also affordable."
+
+**After:**
+> "Our platform answers in under 90ms and has not dropped a request in eight months. It costs $19 a month."
+
+**Changes:** Cut the adjective triple, which padded one true claim into three vague ones, and deleted "here's the interesting part." Each surviving sentence carries a number a reader can check.
+
+---
+
+## Example 10: False Concession + Prediction Hedging
+
+**Before:**
+> "While the tool is impressive, challenges remain. It could potentially eventually become a key player in the space."
+
+**After:**
+> "The tool handles 10k requests a second but drops every connection on restart, so you can't deploy during the day. Fix that and it beats Redis for our queue; leave it and it's a toy."
+
+**Changes:** Replaced the vague concession with the specific limitation and its cost, and swapped the stacked hedges ("could potentially eventually") for a committed claim with a real comparison.

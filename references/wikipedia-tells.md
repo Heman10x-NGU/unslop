@@ -92,6 +92,15 @@ These betray AI in posts, READMEs, and docs even when the prose is clean.
 - Inline-header lists: every bullet is "**Term**: explanation."
 - Rule of three in lists by default: three bullets, three adjectives, three examples, every time. Use the true count.
 
+## Machine Residue and Leaked Artifacts
+
+Copy-paste from a chat tool drags fragments that no human would type. In published text these are immediate, fatal tells. Search and remove every one.
+
+- Citation-markup leaks: `citeturn0search0`, `contentReference[oaicite:0]`, `oai_citation`, `[attached_file:1]`, `grok_card`.
+- AI-tool URL parameters on links: `utm_source=chatgpt.com`, `utm_source=copilot.com`, `utm_source=openai`, `utm_source=claude.ai`, `utm_source=perplexity.ai`, `referrer=grok.com`. Strip the tracking parameter from the URL.
+- Unfilled placeholders: `[Your Name]`, `[INSERT SOURCE URL]`, `[Describe the section]`, `2025-XX-XX`, and stray HTML or Markdown comments holding placeholder text.
+- Reasoning-chain artifacts that escaped into prose: "Let me think step by step," "Breaking this down," "First, let's consider," "To approach this systematically."
+
 ## Vocabulary Drifts by Model Generation
 
 The blacklist dates fast. Wikipedia tracks the high-frequency set shifting across model releases ("delve" and "tapestry" peaked in 2024; "showcasing," "enhance," and "emphasizing" dominate later). Do not trust any fixed list to stay current. Trust the mechanism at the top of this file: when a word is doing emphasis instead of carrying information, cut it.

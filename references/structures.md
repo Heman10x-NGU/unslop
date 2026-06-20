@@ -43,6 +43,19 @@ Sentence fragments for emphasis read as manufactured profundity.
 
 **Instead:** Complete sentences. Trust content over presentation.
 
+## The Rule of Three
+
+Models default to triples because three items sound thorough without requiring a fourth real one. It shows up everywhere: three adjectives, three-item lists, three parallel clauses, three examples. One or two of the three is usually padding the model invented to hit the rhythm.
+
+| Pattern | Problem |
+|---------|---------|
+| "fast, reliable, and scalable" | Adjective triple; check if all three are true and load-bearing |
+| "We build, we ship, we iterate." | Parallel-clause triple for cadence |
+| "It's clear, it's simple, and it works." | Filler triple ending on the weakest item |
+| Every list arriving at exactly three bullets | Default count, not the true count |
+
+**Instead:** Use the real count. If two adjectives are true and one is filler, write two. If the true count is five, write five. Break the cadence on purpose: a single sharp adjective often beats three soft ones.
+
 ## Rhetorical Setups
 
 These announce insight rather than deliver it.
@@ -55,6 +68,31 @@ These announce insight rather than deliver it.
 | "And that's okay." | Unnecessary permission |
 
 **Instead:** Make the point. Let readers draw conclusions.
+
+## Rhetorical-Question Section Transitions
+
+Using a question to bridge sections, then answering it, is a stall. The question pretends to engage the reader while the model gathers itself.
+
+| Pattern | Problem |
+|---------|---------|
+| "So why does this matter?" | Section-transition filler |
+| "But what does this mean for you?" | Manufactured engagement |
+| "What's next?" (as a heading or pivot) | Empty hinge |
+| "So how do we fix it?" | Setup for an answer you could state directly |
+
+**Instead:** State the next claim. "It matters because the build now fails on every merge." Drop the question entirely.
+
+## False Concession
+
+Conceding a vague difficulty to sound balanced, then retreating to a vague reassurance. Both halves carry no information. This is the sentence-level version of the "challenges and future" formula (see wikipedia-tells.md).
+
+| Pattern | Problem |
+|---------|---------|
+| "While X is impressive, Y remains a challenge." | Both halves vague |
+| "Although it has made strides, questions remain." | Concedes nothing specific, promises nothing specific |
+| "It's not perfect, but it's a step in the right direction." | Hedged non-claim |
+
+**Instead:** Name the specific limitation and what it costs. "It handles 10k requests a second but drops every connection on restart, so you cannot deploy during business hours."
 
 ## Formulaic Constructions
 

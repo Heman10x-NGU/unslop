@@ -30,7 +30,13 @@ Eliminate predictable AI writing patterns from prose.
 
 8. **Cut quotables.** If it sounds like a pull-quote, rewrite it.
 
-9. **Drop the puffery and the praise of significance.** No travel-brochure adjectives ("nestled," "vibrant," "rich heritage"). No telling the reader something matters ("stands as a testament," "plays a vital role"). No chat-model residue ("Great question," "In conclusion," "As an AI"). See [references/wikipedia-tells.md](references/wikipedia-tells.md).
+9. **Drop the puffery and the praise of significance.** No travel-brochure adjectives ("nestled," "vibrant," "rich heritage"). No telling the reader something matters ("stands as a testament," "plays a vital role"). No chat-model residue ("Great question," "In conclusion," "As an AI"). Strip leaked artifacts (citation markup, `utm_source=chatgpt.com` links, unfilled `[placeholders]`). See [references/wikipedia-tells.md](references/wikipedia-tells.md).
+
+10. **Attribute or cut.** No "studies show," "experts agree," or "research suggests" without naming the study, the expert, or the date. Name the source or state the claim on your own authority. Never invent a citation to fill the gap. See [references/phrases.md](references/phrases.md).
+
+11. **Connect by logic, not by transition words.** Cut "Moreover," "Furthermore," "Additionally," "Notably." If two paragraphs need a conjunction to attach, they are not attached: rewrite or merge them. Don't default to the rule of three; use the true count.
+
+12. **Add what the model left out, not just remove tells.** Stripping patterns gets you to neutral; it doesn't get you to human. Put in the concrete specifics, the point of view, and the uneven rhythm that verified human writing has. See [references/detection.md](references/detection.md) for how detectors measure this and how widely-read human prose reads.
 
 ## Guardrails (Read Before Cutting)
 
@@ -64,6 +70,15 @@ Before delivering prose:
 - Inflated copula ("serves as," "represents") where "is" works? Use "is."
 - Trailing "-ing" clause faking analysis ("..., highlighting its importance")? Cut the tail.
 - Chat residue ("Great question," "In conclusion," "I hope this helps")? Delete.
+- Conjunctive opener ("Moreover," "Furthermore," "Notably")? Cut it; connect by logic or merge.
+- Vague attribution ("studies show," "experts agree")? Name the source or state it yourself. Never invent one.
+- Triple where the true count is one or two ("fast, reliable, and scalable")? Use the real count.
+- Rhetorical question bridging a section ("So why does this matter?")? State the next claim instead.
+- Self-labeling ("this is the interesting part")? Cut the label; let the point stand.
+- Stacked hedges ("could potentially eventually")? State the claim or the uncertainty once.
+- Leaked artifact (`citeturn`, `oai_citation`, `utm_source=chatgpt.com`, `[Your Name]`)? Strip it.
+- Engagement hook or social closer ("here's the kicker," "must-read")? Delete.
+- Enough concrete specifics (a name, number, date, quote) that only someone who knew the subject could have written it? If not, add them or cut the empty sentence.
 
 ## Scoring
 
@@ -80,8 +95,9 @@ Then rate 1-10 on each dimension. Anchor each score: 3 means the pattern runs th
 | Trust | Respects reader intelligence? | Explains the obvious, softens everything | States facts, lets reader judge |
 | Authenticity | Sounds human or de-slopped-by-robot? | Choppy fragments, no connective tissue | Reads like one person talking |
 | Density | Anything cuttable? | Padding survives | Every word load-bearing |
+| Specificity | Concrete or generic? | Vague nouns, no names/numbers/dates | Checkable facts only an insider would know |
 
-Below 35/50: revise. A high Directness score paired with a low Authenticity score means you over-cut into staccato. Add the connective tissue back.
+Below 42/60: revise. A high Directness score paired with a low Authenticity score means you over-cut into staccato; add the connective tissue back. A low Specificity score is the one detectors catch first: generic prose scores low on perplexity. Replace the vague nouns with real facts, or cut the sentences that have none.
 
 ## Examples
 
